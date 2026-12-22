@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<defs>
+<clipPath id="c"><rect x="1" y="1" width="898" height="158" rx="28"/></clipPath>
+<filter id="f" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="32.0"/></filter>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
+<linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.a{animation:a 7s cubic-bezier(.65,0,.35,1) infinite alternate}
+.b{animation:b 9s cubic-bezier(.65,0,.35,1) infinite alternate}
+.s{animation:s 6s cubic-bezier(.77,0,.18,1) infinite}
+@keyframes a{to{transform:translate(315.0px,48.0px)}}
+@keyframes b{to{transform:translate(-270.0px,-48.0px)}}
+@keyframes s{0%,55%{transform:translateX(-360.0px)}100%{transform:translateX(1080.0px)}}
+@media (prefers-reduced-motion:reduce){.a,.b,.s{animation:none}.s{display:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="900" height="160" fill="#0C1022"/>
+<g filter="url(#f)" opacity=".65"><circle class="a" cx="135.0" cy="32.0" r="72.0" fill="#FF5C8A"/><circle class="b" cx="765.0" cy="136.0" r="72.0" fill="#FFB020"/></g>
+<rect width="900" height="160" fill="url(#g)"/>
+<rect class="s" y="0" width="180.0" height="160" fill="url(#s)"/>
+</g>
+<rect x="1" y="1" width="898" height="158" rx="28" fill="none" stroke="url(#e)" stroke-width="1"/>
+<rect x="28" y="32" width="64" height="64" rx="18" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".35"/><path transform="translate(42 46) scale(1.5)" d="M13 3L5 13.5h6L10 21l9-11h-6z" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><text x="116" y="54" font-size="26" font-weight="600" fill="#fff" fill-opacity="1" text-anchor="start">TakeSmart</text><text x="116" y="82" font-size="15" font-weight="300" fill="#fff" fill-opacity="0.82" text-anchor="start">Production quick commerce platform</text><rect x="116" y="103" width="112.80000000000001" height="28" rx="14" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="172.4" y="121.5" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.95" text-anchor="middle">React Native</text><rect x="236.8" y="103" width="90.60000000000001" height="28" rx="14" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="282.1" y="121.5" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.95" text-anchor="middle">Socket.IO</text><rect x="335.40000000000003" y="103" width="83.2" height="28" rx="14" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="377.00000000000006" y="121.5" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.95" text-anchor="middle">Razorpay</text><rect x="426.6" y="103" width="75.80000000000001" height="28" rx="14" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="464.5" y="121.5" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.95" text-anchor="middle">MongoDB</text><rect x="510.40000000000003" y="103" width="46.2" height="28" rx="14" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="533.5" y="121.5" font-size="12.5" font-weight="400" fill="#fff" fill-opacity="0.95" text-anchor="middle">JWT</text><path d="M846 56l16-16M850 40h12v12" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

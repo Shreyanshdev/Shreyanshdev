@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="50" viewBox="0 0 260 50" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<defs>
+<clipPath id="c"><rect x="1" y="1" width="258" height="48" rx="24"/></clipPath>
+<filter id="f" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
+<linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.a{animation:a 7s cubic-bezier(.65,0,.35,1) infinite alternate}
+.b{animation:b 9s cubic-bezier(.65,0,.35,1) infinite alternate}
+.s{animation:s 6s cubic-bezier(.77,0,.18,1) infinite}
+@keyframes a{to{transform:translate(91.0px,15.0px)}}
+@keyframes b{to{transform:translate(-78.0px,-15.0px)}}
+@keyframes s{0%,55%{transform:translateX(-104.0px)}100%{transform:translateX(312.0px)}}
+@media (prefers-reduced-motion:reduce){.a,.b,.s{animation:none}.s{display:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="260" height="50" fill="#0C1022"/>
+<g filter="url(#f)" opacity=".65"><circle class="a" cx="39.0" cy="10.0" r="22.5" fill="#4F8CFF"/><circle class="b" cx="221.0" cy="42.5" r="22.5" fill="#B06CFF"/></g>
+<rect width="260" height="50" fill="url(#g)"/>
+<rect class="s" y="0" width="52.0" height="50" fill="url(#s)"/>
+</g>
+<rect x="1" y="1" width="258" height="48" rx="24" fill="none" stroke="url(#e)" stroke-width="1"/>
+<path transform="translate(20 13) scale(1)" d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><text x="56" y="31" font-size="18" font-weight="500" fill="#fff" fill-opacity="1" text-anchor="start">Featured work</text>
+</svg>
