@@ -1,126 +1,65 @@
-
 <div align="center">
 
-# Hi, I'm **Shreyansh Gupta** 👋
+<img width="100%" src="./header.svg" alt="Shreyansh Gupta, full stack engineer"/>
 
-### Full Stack Engineer • Enterprise Software • React Native
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=20&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;Government+Digital+Platforms;Production+ERP+Systems;React+Native+%7C+Next.js+%7C+Node.js" alt="Full stack engineer"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Government+Digital+Platforms;Production+ERP+Systems;React+Native+%7C+Next.js+%7C+Node.js;Clean+Architecture+%E2%9C%A8" />
-
-<br/>
-
-<a href="https://github.com/Shreyanshdev">
-<img src="https://komarev.com/ghpvc/?username=Shreyanshdev&style=for-the-badge&color=blue"/>
-</a>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel)](https://shreyansh-alpha.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shreyansh-gupta-680025276)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail)](mailto:shreyanshg43@gmail.com)
+<p>
+<a href="https://shreyansh-alpha.vercel.app"><img height="36" width="36" src="https://cdn.simpleicons.org/vercel/8b949e" alt="vercel" title="vercel"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/shreyansh-gupta-680025276"><img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/linkedin/linkedin-original.svg" alt="linkedin" title="linkedin"/></a>&nbsp;&nbsp;
+<a href="mailto:shreyanshg43@gmail.com"><img height="36" width="36" src="https://cdn.simpleicons.org/gmail/EA4335" alt="gmail" title="gmail"/></a>
+</p>
 
 </div>
 
----
+## Featured work
 
-## 🚀 About
-
-- 🏛️ Building **UP PLEDGE** (Government of Uttar Pradesh)
-- 💎 Developing **DhanLekha ERP**
-- 📱 Building **TakeSmart**
-- 🤖 AI-powered enterprise software
-- ⚡ Passionate about scalable systems & clean architecture
-
----
-
-## ✨ Featured Work
-
-### 🏛️ UP PLEDGE
-> Official Government Industrial Land Allotment Portal
-
-`Next.js` • `TypeScript` • `PostgreSQL` • `Tailwind` • `RBAC`
-
-### 💎 DhanLekha ERP
-> AI Powered Offline-First Enterprise ERP
-
-`CRM` • `Inventory` • `Billing` • `Redis` • `BullMQ` • `FastAPI` • `Electron`
-
-### 📱 TakeSmart
-> Production Quick Commerce Platform
-
-`React Native` • `Socket.IO` • `Razorpay` • `MongoDB` • `JWT`
-
----
-
-# ⚡ Tech Arsenal
-
-### Frontend
-
-<p>
-<img height="42" src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,typescript,javascript,tailwind,redux,vite,html,css,sass"/>
-</p>
-
-### Mobile
-
-<p>
-<img height="42" src="https://go-skill-icons.vercel.app/api/icons?i=react"/>
-</p>
-
-`React Native` • `Expo` • `Reanimated` • `React Navigation` • `Redux Toolkit`
-
-### Backend
-
-<p>
-<img height="42" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express"/>
-</p>
-
-`REST API` • `JWT` • `OAuth` • `RBAC` • `Zod` • `Inngest`
-
-### Database
-
-<p>
-<img height="42" src="https://go-skill-icons.vercel.app/api/icons?i=postgres,mongodb,redis,sqlite"/>
-</p>
-
-`Drizzle ORM` • `Knex` • `Mongoose`
-
-### DevOps & Cloud
-
-<p>
-<img height="42" src="https://go-skill-icons.vercel.app/api/icons?i=docker,git,github,linux,vercel"/>
-</p>
-
-`Render` • `Cloudinary` • `BullMQ` • `TurboRepo` • `GitHub Actions`
-
-### AI
-
-<p>
-<img height="42" src="https://go-skill-icons.vercel.app/api/icons?i=openai,python"/>
-</p>
-
-`Claude` • `Gemini` • `LangChain` • `FastAPI`
-
----
-
-## 📊 GitHub
+<br/>
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shreyanshdev&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyanshdev&layout=compact&theme=tokyonight&hide_border=true"/>
+<a href="https://www.pledgeup.in/"><img height="64" src="https://www.pledgeup.in/assets/logos/logo.png" alt="UP PLEDGE logo"/></a>
 </p>
+<h3 align="center"><a href="https://www.pledgeup.in/">UP PLEDGE ↗</a></h3>
+<p align="center">Private industrial parks and MSME growth portal for the Government of Uttar Pradesh.</p>
+<p align="center"><img height="32" src="https://skillicons.dev/icons?i=nextjs,ts,postgres,tailwind" alt="UP PLEDGE stack"/></p>
+<br/>
 
 <p align="center">
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Shreyanshdev&theme=tokyonight&hide_border=true"/>
+<a href="https://dhanlekha-frontend-six.vercel.app/"><img height="64" src="https://dhanlekha-frontend-six.vercel.app/marketing/logo-icon-circle.png" alt="DhanLekha ERP logo"/></a>
 </p>
+<h3 align="center"><a href="https://dhanlekha-frontend-six.vercel.app/">DhanLekha ERP ↗</a></h3>
+<p align="center">Offline-first billing, GST and inventory for shops and wholesalers.</p>
+<p align="center"><img height="32" src="https://skillicons.dev/icons?i=fastapi,electron,redis" alt="DhanLekha ERP stack"/></p>
+<br/>
 
 <p align="center">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shreyanshdev&theme=tokyo-night"/>
+<a href="https://takesmarts.com"><img height="64" src="https://takesmarts.com/logo.png" alt="TakeSmart logo"/></a>
 </p>
+<h3 align="center"><a href="https://takesmarts.com">TakeSmart ↗</a></h3>
+<p align="center">Quick commerce for groceries and daily essentials.</p>
+<p align="center"><img height="32" src="https://skillicons.dev/icons?i=react,nextjs,mongodb,redis" alt="TakeSmart stack"/></p>
+<br/>
 
----
+## Tech stack
 
 <div align="center">
 
-### 💬 Let's Connect
+<p><img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/react/react-original.svg" alt="react" title="react"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.simpleicons.org/nextdotjs/8b949e" alt="nextjs" title="nextjs"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/typescript/typescript-original.svg" alt="typescript" title="typescript"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/javascript/javascript-original.svg" alt="javascript" title="javascript"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" title="tailwind"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/redux/redux-original.svg" alt="redux" title="redux"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/vitejs/vitejs-original.svg" alt="vite" title="vite"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/html5/html5-original.svg" alt="html" title="html"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/css3/css3-original.svg" alt="css" title="css"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/sass/sass-original.svg" alt="sass" title="sass"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.simpleicons.org/expo/8b949e" alt="expo" title="expo"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/nodejs/nodejs-original.svg" alt="nodejs" title="nodejs"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.simpleicons.org/express/8b949e" alt="express" title="express"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/fastapi/fastapi-original.svg" alt="fastapi" title="fastapi"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/python/python-original.svg" alt="python" title="python"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/postgresql/postgresql-original.svg" alt="postgres" title="postgres"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/mongodb/mongodb-original.svg" alt="mongodb" title="mongodb"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/redis/redis-original.svg" alt="redis" title="redis"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/sqlite/sqlite-original.svg" alt="sqlite" title="sqlite"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/docker/docker-original.svg" alt="docker" title="docker"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/git/git-original.svg" alt="git" title="git"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.simpleicons.org/github/8b949e" alt="github" title="github"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/linux/linux-original.svg" alt="linux" title="linux"/>&nbsp;&nbsp;<img height="36" width="36" src="https://cdn.simpleicons.org/vercel/8b949e" alt="vercel" title="vercel"/></p>
 
-*"Building software that solves real-world problems."*
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Shreyanshdev&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shreyanshdev&layout=compact&theme=transparent&hide_border=true" alt="Top languages"/>
+
+<img width="98%" src="https://streak-stats.demolab.com/?user=Shreyanshdev&theme=transparent&hide_border=true" alt="Contribution streak"/>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shreyanshdev/Shreyanshdev/output/snake-dark.svg"/>
+<img width="100%" src="https://raw.githubusercontent.com/Shreyanshdev/Shreyanshdev/output/snake.svg" alt="Contribution graph"/>
+</picture>
 
 </div>
